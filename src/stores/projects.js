@@ -1,11 +1,12 @@
 import { defineStore } from 'pinia'
 
+const base = import.meta.env.BASE_URL
 export const projectsStorage = defineStore('projects', () => {
     const projectsArr = [
         {
             'id': 1,
             'title': 'Сайт фитнес-тренера',
-            'card_img': '/projImgs/Сайт фитнес тренера/Снимок экрана 2026-12-09 122015.png',
+            'card_img': '${base}projImgs/Сайт фитнес тренера/Снимок экрана 2026-12-09 122015.png',
             'link': 'https://dzgoev-fitness.ru/',
             'short_desc': 'Реализованы фронтенд и бэкенд сайта на фреймворках Vue и Laravel',
             'full_description': [
@@ -17,14 +18,14 @@ export const projectsStorage = defineStore('projects', () => {
             ],
             'instruments': ['Vue', 'Laravel', 'Docker', 'Composer'],
             'all_imgs': [
-                '/projImgs/Сайт фитнес тренера/Снимок экрана 2026-12-09 121934.png',
-                '/projImgs/Сайт фитнес тренера/Снимок экрана 2026-12-09 122015.png'
+                '${base}projImgs/Сайт фитнес тренера/Снимок экрана 2026-12-09 121934.png',
+                '${base}projImgs/Сайт фитнес тренера/Снимок экрана 2026-12-09 122015.png'
             ]
         },
         {
             'id': 2,
             'title': 'Расчёт товарной матрицы',
-            'card_img': '/projImgs/Расчет товарного ассортимента/Снимок экрана 2026-12-09 122449.png',
+            'card_img': '${base}projImgs/Расчет товарного ассортимента/Снимок экрана 2026-12-09 122449.png',
             'link': 'https://github.com/BitsEd15/An-example-of-calculating-the-product-matrix-of-a-store-in-Excel',
             'short_desc': 'Расчёт товарной матрицы для открывающегося магазина на основе показателей магазинов-аналогов',
             'full_description': [
@@ -39,12 +40,12 @@ export const projectsStorage = defineStore('projects', () => {
                 '«Нет» означает, что товар не добавляется в матрицу.'
             ],
             'instruments': ['Excel'],
-            'all_imgs': ['/projImgs/Расчет товарного ассортимента/Снимок экрана 2026-12-09 122449.png']
+            'all_imgs': ['${base}projImgs/Расчет товарного ассортимента/Снимок экрана 2026-12-09 122449.png']
         },
         {
             'id': 3,
             'title': 'Анализ ёмкости рынка',
-            'card_img': '/projImgs/проект емкость рынка/Диаграмма выручки.png',
+            'card_img': '${base}projImgs/проект емкость рынка/Диаграмма выручки.png',
             'link': 'https://github.com/BitsEd15/market_research_Barbershop',
             'short_desc': 'Мини-проект. Анализ ёмкости рынка барбершопов в г. Владикавказ',
             'full_description': [
@@ -57,14 +58,14 @@ export const projectsStorage = defineStore('projects', () => {
             ],
             'instruments': ['Excel', 'JavaScript', '2ГИС'],
             'all_imgs': [
-                '/projImgs/проект емкость рынка/Диаграмма выручки.png',
-                '/projImgs/проект емкость рынка/Диаграмма проходимости.png'
+                '${base}projImgs/проект емкость рынка/Диаграмма выручки.png',
+                '${base}projImgs/проект емкость рынка/Диаграмма проходимости.png'
             ]
         },
         {
             'id': 4,
             'title': 'SQL. Сбор, очистка, предварительный анализ данных',
-            'card_img': '/projImgs/Sql проект/dataset-cover.jpg',
+            'card_img': '${base}projImgs/Sql проект/dataset-cover.jpg',
             'link': 'https://github.com/BitsEd15/Dataset_cleaning',
             'short_desc': 'Мини-проект. Сбор и очистка данных, подготовка к дальнейшему анализу',
             'full_description': [
@@ -74,12 +75,12 @@ export const projectsStorage = defineStore('projects', () => {
                 'Провёл очистку данных, первичную трансформацию и подготовку к дальнейшему анализу. Предпринятые шаги расписаны в коде (в рабочих файлах).'
             ],
             'instruments': ['SQL', 'MySQL'],
-            'all_imgs': ['/projImgs/Sql проект/Снимок экрана 2026-12-09 121730.png']
+            'all_imgs': ['${base}projImgs/Sql проект/Снимок экрана 2026-12-09 121730.png']
         },
         {
             'id': 5,
             'title': 'Анализ потребителей в Excel',
-            'card_img': '/projImgs/Анализ рынка велосипеды/Снимок экрана 2026-12-09 114930.png',
+            'card_img': '${base}projImgs/Анализ рынка велосипеды/Снимок экрана 2026-12-09 114930.png',
             'link': 'https://github.com/BitsEd15/Consumer_analysis',
             'short_desc': 'Мини-проект. Анализ покупателей велосипедов. Датасет из Kaggle',
             'full_description': [
@@ -89,7 +90,7 @@ export const projectsStorage = defineStore('projects', () => {
                 'Сделал сводные таблицы и дашборд.'
             ],
             'instruments': ['Excel'],
-            'all_imgs': ['/projImgs/Анализ рынка велосипеды/Снимок экрана 2026-12-09 114930.png']
+            'all_imgs': ['${base}projImgs/Анализ рынка велосипеды/Снимок экрана 2026-12-09 114930.png']
         }
     ];
 
