@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.g-container {
+    width: 100%;
+    max-width: 407px;
+    padding: 0 16px;
+    margin: 0 auto;
+}
+@media (min-width: 768px) {
+    .g-container {
+        max-width: 832px;
+        padding: 0 32px;
+    }
+}
+@media (min-width: 1440px) {
+    .g-container {
+        max-width: 1600px;
+        padding: 0 80px;
+    }
+}
