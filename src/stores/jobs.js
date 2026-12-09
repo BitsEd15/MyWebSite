@@ -7,7 +7,7 @@ export const jobsStorage = defineStore('jobs', () => {
         {
             'id': 1,
             'title': 'ВкусВилл',
-            'logo': '${base}ВВ.png',
+            'logo': base + 'ВВ.png',
             'job-title': 'Старший аналитик ассортимента',
             'time_spent': '2025-2026',
             'responsibilities': [
@@ -28,7 +28,7 @@ export const jobsStorage = defineStore('jobs', () => {
         {
             'id': 2,
             'title': 'Перекресток',
-            'logo': '${base}perekrestok_logo_cir.png',
+            'logo': base + 'perekrestok_logo_cir.png',
             'job-title': 'Менеджер по прогнозированию спроса',
             'time_spent': '2023-2025',
             'responsibilities': [
@@ -43,7 +43,7 @@ export const jobsStorage = defineStore('jobs', () => {
         {
             'id': 3,
             'title': 'М.Видео-Эльдорадо',
-            'logo': '${base}мвидео.png',
+            'logo': base + 'мвидео.png',
             'job-title': 'Менеджер по управлению запасами',
             'time_spent': '2023',
             'responsibilities': [
@@ -61,7 +61,7 @@ export const jobsStorage = defineStore('jobs', () => {
         {
             'id': 4,
             'title': 'Пятёрочка',
-            'logo': '${base}Пятерка.png',
+            'logo': base + 'Пятерка.png',
             'job-title': 'Специалист операционного пополнения',
             'time_spent': '2021-2023',
             'responsibilities': [
